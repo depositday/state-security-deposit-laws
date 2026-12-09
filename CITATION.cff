@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite it as below and link to https://depositday.app/deposit-deadline"
+type: dataset
+title: "DepositDay State Deposit Law Index"
+authors:
+  - name: "DepositDay"
+    website: "https://depositday.app/"
+version: "2026-12-08"
+date-released: "2026-12-08"
+url: "https://depositday.app/deposit-deadline"
+license: CC-BY-4.0
+keywords:
+  - security deposit
+  - landlord tenant law
+  - state law
+  - housing
+abstract: "Security deposit return deadlines, deposit caps, penalties and statute citations for all 50 US states and the District of Columbia, with official source links and last-checked dates."
