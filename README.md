@@ -46,7 +46,7 @@ The same files are on the site: [CSV](https://depositday.app/downloads/state-dep
 
 - Each row is a plain-English summary of the state's security deposit statute, read against the statute text published by the state legislature or another official publisher (`source_url`).
 - Where the official site loads its text by script or refused automated requests, the row was checked against a full-text mirror of the code, and `check_note` says so.
-- 1 row is not yet re-checked: Arkansas (Arkansas Code is published through LexisNexis; text could not be opened on Nov 22, 2026). Their values come from the earlier review and match the DepositDay site.
+- 1 row is not yet re-checked: Arkansas (Arkansas Code is published through LexisNexis; text could not be opened on Nov 22, 2026). Its values come from the earlier review and match the DepositDay site.
 - The files are generated from the same source file that powers [depositday.app/deposit-deadline](https://depositday.app/deposit-deadline), so this repo and the site never drift. Each release is tagged by the latest check date.
 - Local ordinances (Chicago, for example) can add rules and are not covered.
 
