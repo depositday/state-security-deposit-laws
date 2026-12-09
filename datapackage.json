@@ -1,0 +1,114 @@
+{
+  "name": "state-deposit-law-index",
+  "title": "DepositDay State Deposit Law Index",
+  "version": "2026-12-08",
+  "homepage": "https://depositday.app/deposit-deadline",
+  "description": "Security deposit rules for all 50 US states and the District of Columbia: return deadline, deposit cap, penalty for wrongful withholding, statute citation, official source link and last-checked date.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "DepositDay",
+      "path": "https://depositday.app/",
+      "role": "publisher"
+    }
+  ],
+  "keywords": [
+    "security deposit",
+    "landlord tenant law",
+    "rental law",
+    "housing",
+    "united states",
+    "state law"
+  ],
+  "resources": [
+    {
+      "name": "state-deposit-law-index",
+      "path": "data/state-deposit-law-index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State or district name (50 states plus the District of Columbia)."
+          },
+          {
+            "name": "postal",
+            "type": "string",
+            "description": "Two-letter USPS code."
+          },
+          {
+            "name": "deadline_days",
+            "type": "integer",
+            "description": "Days the landlord has to return the deposit or send an itemized statement after move-out. Empty where the statute sets no single number (see deadline_rule)."
+          },
+          {
+            "name": "deadline_unit",
+            "type": "string",
+            "description": "\"days\" (calendar) or \"business days\"."
+          },
+          {
+            "name": "deadline_rule",
+            "type": "string",
+            "description": "The deadline in plain English, including triggers and exceptions."
+          },
+          {
+            "name": "deposit_limit",
+            "type": "string",
+            "description": "Statutory cap on the deposit amount, or \"No cap\"."
+          },
+          {
+            "name": "penalty",
+            "type": "string",
+            "description": "What the tenant can recover when the deposit is wrongfully withheld or returned late."
+          },
+          {
+            "name": "statute",
+            "type": "string",
+            "description": "Statute citation."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Official source for the statute text (state legislature or other official publisher)."
+          },
+          {
+            "name": "source_publisher",
+            "type": "string",
+            "description": "Who publishes source_url."
+          },
+          {
+            "name": "last_checked",
+            "type": "date",
+            "description": "Date (YYYY-MM-DD) the row was last read against the statute text. Empty means not yet re-checked (see check_note)."
+          },
+          {
+            "name": "check_note",
+            "type": "string",
+            "description": "Caveats on how the row was checked. Empty when there are none."
+          },
+          {
+            "name": "state_page",
+            "type": "string",
+            "description": "DepositDay page for that state, with the full rules, deduction limits and a deadline calculator."
+          }
+        ],
+        "primaryKey": "postal"
+      }
+    },
+    {
+      "name": "state-deposit-law-index-json",
+      "path": "data/state-deposit-law-index.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}
