@@ -1,5 +1,7 @@
 # DepositDay State Deposit Law Index
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25031894.svg)](https://doi.org/10.5281/zenodo.25031894)
+
 Security deposit laws for all 50 US states and the District of Columbia, in one table: how many days a landlord has to return the deposit, the cap on the deposit, the penalty for wrongful withholding, the statute citation, a link to the official statute text and the date each row was last checked.
 
 **Live table, state pages and deadline calculator:** [depositday.app/deposit-deadline](https://depositday.app/deposit-deadline)
@@ -10,6 +12,8 @@ Security deposit laws for all 50 US states and the District of Columbia, in one 
 | Latest check | December 8, 2026 |
 | Return deadlines in the data | 14, 20, 21, 30, 31, 45, 60 days (Kentucky and Tennessee: no single number) |
 | States with no deposit cap | 21 |
+| DOI | [10.5281/zenodo.25031894](https://doi.org/10.5281/zenodo.25031894) (all versions) |
+| Also on | [Zenodo](https://zenodo.org/records/25031895), [Hugging Face](https://huggingface.co/datasets/DepositDay/us-security-deposit-laws-by-state), [Kaggle](https://www.kaggle.com/datasets/depositday/us-security-deposit-laws-by-state) |
 | License | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Files | [`data/state-deposit-law-index.csv`](data/state-deposit-law-index.csv), [`data/state-deposit-law-index.json`](data/state-deposit-law-index.json) |
 
@@ -52,7 +56,7 @@ The same files are on the site: [CSV](https://depositday.app/downloads/state-dep
 
 ## Cite it
 
-> DepositDay. (2026, December 8). DepositDay State Deposit Law Index. https://depositday.app/deposit-deadline
+> DepositDay. (2026, December 8). DepositDay State Deposit Law Index (Version 2026.12.08) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25031894. Live table: https://depositday.app/deposit-deadline
 
 Bluebook: *DepositDay State Deposit Law Index*, DepositDay (Dec. 8, 2026), https://depositday.app/deposit-deadline.
 
