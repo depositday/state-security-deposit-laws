@@ -1,0 +1,13 @@
+{
+  "title": "DepositDay State Deposit Law Index: US security deposit laws by state",
+  "upload_type": "dataset",
+  "description": "<p>Security deposit return deadlines, deposit limits, penalties for wrongful withholding and statute citations for all 50 US states and the District of Columbia, with an official source link and a last-checked date for every row. Plain-English summaries of each state statute; general information, not legal advice.</p><p>Live version, state pages and method: <a href=\"https://depositday.app/deposit-deadline\">https://depositday.app/deposit-deadline</a>. Credit: DepositDay State Deposit Law Index, depositday.app/deposit-deadline.</p>",
+  "creators": [{"name": "DepositDay"}],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["security deposit", "landlord tenant law", "state law", "housing", "renters", "United States"],
+  "related_identifiers": [
+    {"identifier": "https://depositday.app/deposit-deadline", "relation": "isSupplementTo", "resource_type": "dataset"},
+    {"identifier": "https://www.kaggle.com/datasets/depositday/us-security-deposit-laws-by-state", "relation": "isIdenticalTo", "resource_type": "dataset"}
+  ]
+}
